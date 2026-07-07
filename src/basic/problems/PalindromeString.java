@@ -1,7 +1,7 @@
 package basic.problems;
 import java.util.Scanner;
 
-public class Palindrome {
+public class PalindromeString {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
